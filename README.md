@@ -35,5 +35,5 @@ sudo dnf install ffmpeg parallel -y
 ```
 # Usage Example
 ```
-./glue_videos_with_audos.sh [путь_к_папке_с_видео] [путь_к_папке_с_аудио] [путь_к_папке_с_выходными_файлами]
+./glue_videos_with_audios.sh [path_to_video_folder] [path_to_audio_folder] [path_to_output_folder]
 ```
